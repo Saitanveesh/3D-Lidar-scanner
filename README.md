@@ -1,5 +1,11 @@
 # 3D LiDAR Scanner MK2 — Build Files and Learning Reference
 
+<!-- project-brief -->
+**Embedded systems / sensing** · `Attributed upstream reference`
+
+Learning and documentation around an existing third-party scanner design; original authorship retained.
+<!-- /project-brief -->
+
 <p align="center">
   <img src="Picture.jpg" alt="3D LiDAR Scanner MK2 hardware photograph, sourced from Charles Grassin's original project" width="560">
 </p>
